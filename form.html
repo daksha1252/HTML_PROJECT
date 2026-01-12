@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/128/2991/2991110.png">
+  </head>
+  <body>
+    <h1>Course Registration Form</h1>
+    <form>
+      <fieldset>
+        <legend>Personal Details</legend>
+        <table>
+          <tr>
+            <td><label for="FN">First Name</label></td>
+            <td> <input type="text" placeholder="Ex: Dakshayini" name="FN" id="FN" required/></td>
+          </tr>
+          <tr>
+            <td> <label for="SN">Surname</label></td>
+            <td><input type="text" placeholder="Ex:B" name="SN" id="SN"/></td>
+          </tr>
+          <tr>
+            <td> <label for="MN">Mobile Number</label></td>
+            <td><input type="tel" placeholder="Ex: 9392866133" name="MN" id="MN" required/></td>
+          </tr>
+          <tr>
+            <td> <label for="E">Email</label></td>
+            <td><input type="email" placeholder="Ex: dakshayini@gmail.com" name="E" id="E" required/></td>
+          </tr>
+          <tr>
+            <td><label for="PW">Password</label></td>
+            <td> <input type="password" placeholder="min 5 characters" name="PW" id="PW" required/></td>
+          </tr>
+          <tr>
+            <td><label for="CP">Confirm Password</label></td>
+            <td> <input type="password" name="CP" id="CP" required/></td>
+          </tr>
+          <tr>
+            <td><label for="dob">DOB</label></td>
+            <td> <input type="date" name="dob" id="dob" required/></td>
+          </tr>
+          <tr>
+            <td> <label for="g">Gender</label></td>
+            <td><input type="radio" value="Male" name="g" required/>Male
+        <input type="radio" value="Female" name="g" required/>Female
+        <input type="radio" value="Custom" name="g" required/>Custom</td>
+          </tr>
+          <tr>
+            <td><label>Select Country</label></td>
+            <td> <select>
+              <option value="none">SELECT</option>
+          <option value="INDIA">INDIA</option>
+          <option value="USA">USA</option>
+          <option value="AUSTRALIA">AUSTRALIA</option>
+          <option value="UK">UK</option>
+          <option value="EUROPE">EUROPE</option>
+          <option value="UAE">UAE</option></td>
+          </tr>
+          <tr>
+            <td><label for="pic">Upload Picture</label></td>
+            <td><input type="file" name="pic" id="pic" required/></td>
+          </tr>
+          
+        </table>
+        <button type="reset">Reset</button>
+      </fieldset>
+      <fieldset>
+        <legend>Course Details</legend>
+        <table><tr>
+        <td><label for="SC">Select Course</label></td>
+        <td><select>
+          <option value="none">SELECT COURSE</option>
+          <option value="Python Full Stack">Python Full Stack</option>
+          <option value="Java Full Stack">Java Full Stack</option>
+          <option value="Data Science">Data Science</option>
+        </select></td>
+      </tr>
+        <tr><td><label for="DM">Delievery Mode</label></td>
+        <td><input type="checkbox" name="DM" id="DM">ONLINE
+        <input type="checkbox" name="DM" id="DM">OFFLINE
+      </td></tr></table>
+      <label for="">Comments</label><br>
+      <textarea resize="none" rows="5" cols="35"></textarea><br>
+      <button type="submit">Submit</button>
+      </fieldset>
+    </form>
+  </body>
+</html>
